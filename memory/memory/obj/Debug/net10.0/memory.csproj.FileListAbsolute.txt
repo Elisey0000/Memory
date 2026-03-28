@@ -1,0 +1,14 @@
+C:\Users\Домашний\Desktop\C#\memory\memory\bin\Debug\net10.0\memory.exe
+C:\Users\Домашний\Desktop\C#\memory\memory\bin\Debug\net10.0\memory.deps.json
+C:\Users\Домашний\Desktop\C#\memory\memory\bin\Debug\net10.0\memory.runtimeconfig.json
+C:\Users\Домашний\Desktop\C#\memory\memory\bin\Debug\net10.0\memory.dll
+C:\Users\Домашний\Desktop\C#\memory\memory\bin\Debug\net10.0\memory.pdb
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\memory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\memory.AssemblyInfoInputs.cache
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\memory.AssemblyInfo.cs
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\memory.csproj.CoreCompileInputs.cache
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\memory.dll
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\refint\memory.dll
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\memory.pdb
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\memory.genruntimeconfig.cache
+C:\Users\Домашний\Desktop\C#\memory\memory\obj\Debug\net10.0\ref\memory.dll
